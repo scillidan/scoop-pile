@@ -1,0 +1,40 @@
+{
+    "version": "20261109",
+    "description": "A library of Lua scripts for use with Clink.",
+    "homepage": "https://github.com/chrisant996/clink-gizmos",
+    "license": "MIT",
+    "suggest": {
+        "clink": "main/clink"
+    },
+    "url": "https://github.com/chrisant996/clink-gizmos/archive/main.zip",
+    "hash": "58bf15f799e710765ec7663ef2e0cc2202c2acf33a0f8970dfef38fb0415fdaf",
+    "extract_dir": "clink-gizmos-main",
+    "pre_install": "Remove-Item -Path \"$dir\\*\" -Exclude 'modules', '*.lua', 'LICENSE', 'README.md' -Recurse -Force",
+    "installer": {
+        "script": [
+            "$luapath = Join-Path (Split-Path -Path \"$dir\" -Parent) \"current\"",
+            "if (Get-Command clink -ErrorAction SilentlyContinue) {",
+            "    clink installscripts \"$luapath\"",
+            "} else {",
+            "    warn 'Clink not found; install Clink, then run: clink installscripts'",
+            "}"
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "$luapath = Join-Path (Split-Path -Path \"$dir\" -Parent) \"current\"",
+            "if (Get-Command clink -ErrorAction SilentlyContinue) {",
+            "    clink uninstallscripts \"$luapath\"",
+            "}"
+        ]
+    },
+    "checkver": {
+        "url": "https://api.github.com/repos/chrisant996/clink-gizmos/commits?per_page=1",
+        "jsonpath": "$[0].commit.author.date",
+        "regex": "(\\d{4})-(\\d{2})-(\\d{2}).*",
+        "replace": "$1$2$3"
+    },
+    "autoupdate": {
+        "url": "https://github.com/chrisant996/clink-gizmos/archive/main.zip"
+    }
+}
