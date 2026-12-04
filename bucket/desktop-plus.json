@@ -1,5 +1,5 @@
 {
-    "version": "3.7.1.0",
+    "version": "3.7.2.0",
     "description": "A GitHub Desktop fork with advanced functionality and improvements.",
     "homepage": "https://desktop-plus.org",
     "license": "MIT",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/desktop-plus/desktop-plus/releases/download/v3.7.1.0/DesktopPlus-v3.7.1.0-windows-x64.exe#/DesktopPlus.exe",
-            "hash": "bb9772c051a81098ec8e0eda0aaedc80330d87f8a0c3049afc89cb5264045596"
+            "url": "https://github.com/desktop-plus/desktop-plus/releases/download/v3.7.2.0/DesktopPlus-v3.7.2.0-windows-x64.exe#/DesktopPlus.exe",
+            "hash": "0c709d3a67db9a7e79a7003b978ec288dc0ec8ffcf3a2bac854647a74c95f078"
         },
         "arm64": {
-            "url": "https://github.com/desktop-plus/desktop-plus/releases/download/v3.7.1.0/DesktopPlus-v3.7.1.0-windows-arm64.exe#/DesktopPlus.exe",
-            "hash": "9647513b9f41baf8bb4c991bfbd6f4bd87768e448b5b2e15d8443b25d773f182"
+            "url": "https://github.com/desktop-plus/desktop-plus/releases/download/v3.7.2.0/DesktopPlus-v3.7.2.0-windows-arm64.exe#/DesktopPlus.exe",
+            "hash": "84e9932e9f550c8b2feb68283876f2f3e099f6ff18b2587e0669aa4ecbe14846"
         }
     },
     "post_install": [
