@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/ilius/pyglossary/releases/download/5.5.0/PyGlossary-5.5.0-Windows-X64-dist.zip",
-            "hash": "082c3fbe91c73a4fa67412611936cbe850c3c43364b18eaecae1b46bdedda5f2"
+            "hash": "dd9933011a741d3a6708a152753cbbd8f67391e25fe1ca040d59a79ef9ef56ec"
         }
     },
     "bin": [
