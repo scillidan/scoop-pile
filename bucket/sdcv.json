@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/scillidan/sdcv-windows-build/releases/download/v0.5.6/sdcv-windows-x64-0.5.6.zip",
-            "hash": "7dd2390b14d88299d9ef1595be87cc91982b29396b3ad952d1e1441b4fe28e23",
+            "hash": "eb918d24e5efce9e6e7b711e1ad667c49c661b1d867d1013944b41de972f1ad3",
             "extract_dir": "sdcv-windows-x64-0.5.6"
         }
     },
