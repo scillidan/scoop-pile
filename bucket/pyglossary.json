@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/ilius/pyglossary/releases/download/5.6.0/PyGlossarySlint-5.6.0-Windows-X64-dist.zip",
-            "hash": "dd9933011a741d3a6708a152753cbbd8f67391e25fe1ca040d59a79ef9ef56ec"
+            "hash": "5ad509af61b03f0c82a3f095bdb6e9907a98810f57f099fbe66599a7ff904931"
         }
     },
     "bin": [
