@@ -1,5 +1,5 @@
 {
-    "version": "5.5.0",
+    "version": "5.6.0",
     "description": "A tool for converting dictionary files aka glossaries.",
     "homepage": "https://github.com/ilius/pyglossary",
     "license": "GPL-3.0-or-later",
@@ -8,19 +8,19 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ilius/pyglossary/releases/download/5.5.0/PyGlossary-5.5.0-Windows-X64-dist.zip",
+            "url": "https://github.com/ilius/pyglossary/releases/download/5.6.0/PyGlossarySlint-5.6.0-Windows-X64-dist.zip",
             "hash": "dd9933011a741d3a6708a152753cbbd8f67391e25fe1ca040d59a79ef9ef56ec"
         }
     },
     "bin": [
         [
-            "PyGlossary.exe",
+            "PyGlossarySlint.exe",
             "pyglossary"
         ]
     ],
     "shortcuts": [
         [
-            "PyGlossary.exe",
+            "PyGlossarySlint.exe",
             "PyGlossary"
         ]
     ],
@@ -28,7 +28,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/ilius/pyglossary/releases/download/$version/PyGlossary-$version-Windows-X64-dist.zip"
+                "url": "https://github.com/ilius/pyglossary/releases/download/$version/PyGlossarySlint-$version-Windows-X64-dist.zip"
             }
         }
     }
