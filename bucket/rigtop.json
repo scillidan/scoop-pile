@@ -1,5 +1,5 @@
 {
-    "version": "0.40.0",
+    "version": "0.41.0",
     "description": "System monitor for workstations, laptops and NAS — terminal UI and native GUI, many hosts over SSH.",
     "homepage": "https://github.com/akivajp/rigtop",
     "license": "Apache-2.0|MIT",
@@ -8,9 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/akivajp/rigtop/releases/download/v0.40.0/rigtop-v0.40.0-x86_64-pc-windows-msvc.zip",
-            "hash": "bdf9c8f06b0733cc607aaae7773b96a5f2fd0cc3a3a723f361d08546f77740bb",
-            "extract_dir": "rigtop-v0.40.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/akivajp/rigtop/releases/download/v0.41.0/rigtop-v0.41.0-x86_64-pc-windows-msvc.zip",
+            "hash": "06f5c8d2acae2674e612eb6d74965253c0c0ab85207058a5794a86f53c2dfb54",
+            "extract_dir": "rigtop-v0.41.0-x86_64-pc-windows-msvc"
         }
     },
     "pre_install": "Remove-Item \"$dir\\rigtop-gui.exe\"",
