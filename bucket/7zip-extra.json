@@ -1,11 +1,11 @@
 {
-    "version": "26.06",
+    "version": "26.07",
     "description": "7-Zip Extra: standalone console version, 7z DLL, Plugin for Far Manager.",
     "homepage": "https://www.7-zip.org/",
     "license": "LGPL-2.1-or-later",
-    "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-extra.7z",
-    "hash": "396c180f12d2247c24b0b1fcd482c6fc2a2700f61211ffede1061dd971f5e104",
-    "extract_dir": "7z2606-extra",
+    "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-extra.7z",
+    "hash": "085ccc68e773f0ab98de0cd67460f1cc942c43302182e1c03f2b909de7886f4b",
+    "extract_dir": "7z2607-extra",
     "architecture": {
         "64bit": {
             "bin": "x64/7za.exe"
